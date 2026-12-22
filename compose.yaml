@@ -1,0 +1,30 @@
+# Start with: docker compose up --build
+# Then open http://localhost:8000
+services:
+  app:
+    build: .
+    ports:
+      # There is no login yet, so only this computer may connect.
+      - "127.0.0.1:8000:8000"
+    environment:
+      # Passed on from your shell or a .env file, if set. Without them everything runs offline.
+      LLM_PROVIDER:
+      LLM_MODEL:
+      VISION_PROVIDER:
+      VISION_MODEL:
+      VISION_BASE_URL:
+      VISION_API_KEY:
+      ANTHROPIC_API_KEY:
+      OPENAI_API_KEY:
+      AWS_ACCESS_KEY_ID:
+      AWS_SECRET_ACCESS_KEY:
+      AWS_SESSION_TOKEN:
+      AWS_REGION:
+    volumes:
+      - data:/data
+      # Synced overrides land in the project, where the evals read them. The app runs as user 1000,
+      # so on Linux that user needs write access to this folder.
+      - ./evals/feedback_cases:/app/evals/feedback_cases
+
+volumes:
+  data:

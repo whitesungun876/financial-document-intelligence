@@ -1,0 +1,684 @@
+{
+ "case_id": "0bd281f86e254c56b6b06386dbcd9046",
+ "domain": "kyb",
+ "created_at": "2026-12-22T08:51:05.816+00:00",
+ "run": 1,
+ "reference_date": "2026-06-30",
+ "decision": "REJECTED",
+ "documents": [
+  {
+   "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+   "doc_type": "company_registry",
+   "filename": "company_registry.pdf",
+   "uploaded_at": "2026-12-22T08:51:05.820+00:00",
+   "fields": [
+    {
+     "field_name": "company_name",
+     "value": "Tomrum Studio ApS",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.165402,
+       0.537617,
+       0.181722
+      ],
+      "quote": "Tomrum Studio ApS",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "registration_number",
+     "value": "99000011",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.19866,
+       0.461097,
+       0.214981
+      ],
+      "quote": "99000011",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "registered_address",
+     "value": "Prøvevej 11, 9900 Frederikshavn",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.231919,
+       0.63379,
+       0.248239
+      ],
+      "quote": "Prøvevej 11, 9900 Frederikshavn",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "incorporation_date",
+     "value": "2020-03-15",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.265177,
+       0.472285,
+       0.281498
+      ],
+      "quote": "2020-03-15",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "issue_date",
+     "value": "2026-05-16",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.298436,
+       0.472285,
+       0.314756
+      ],
+      "quote": "2026-05-16",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "directors[0]",
+     "value": "Anna Testesen",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+      "doc_type": "company_registry",
+      "page": 2,
+      "bbox": [
+       0.386376,
+       0.129768,
+       0.499365,
+       0.146088
+      ],
+      "quote": "Anna Testesen",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "directors[1]",
+     "value": "Carla Eksempel",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+      "doc_type": "company_registry",
+      "page": 2,
+      "bbox": [
+       0.386376,
+       0.158275,
+       0.504926,
+       0.174595
+      ],
+      "quote": "Carla Eksempel",
+      "provenance_mode": "exact_bbox"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "digital_fast",
+    "2": "digital_fast"
+   },
+   "routing_reasons": {
+    "1": [],
+    "2": []
+   },
+   "unreadable_pages": []
+  },
+  {
+   "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+   "doc_type": "ubo_declaration",
+   "filename": "ubo_declaration.pdf",
+   "uploaded_at": "2026-12-22T08:51:05.824+00:00",
+   "fields": [
+    {
+     "field_name": "company_name",
+     "value": "Tomrum Studio ApS",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.152069,
+       0.297407,
+       0.173285
+      ],
+      "quote": "Tomrum Studio ApS",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "declaration_date",
+     "value": "2026-05-31",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.235185,
+       0.353075,
+       0.321095,
+       0.369395
+      ],
+      "quote": "2026-05-31",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].full_name",
+     "value": "Anna Testesen",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.248548,
+       0.213783,
+       0.264868
+      ],
+      "quote": "Anna Testesen",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].ownership_pct",
+     "value": 60.0,
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.369577,
+       0.248548,
+       0.417202,
+       0.264868
+      ],
+      "quote": "60.0%",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].dob",
+     "value": "1980-02-14",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.520767,
+       0.248548,
+       0.606677,
+       0.264868
+      ],
+      "quote": "1980-02-14",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].nationality",
+     "value": "Danish",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.705556,
+       0.248548,
+       0.757834,
+       0.264868
+      ],
+      "quote": "Danish",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].full_name",
+     "value": "Bo Prøvemand",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.277055,
+       0.212826,
+       0.293376
+      ],
+      "quote": "Bo Prøvemand",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].ownership_pct",
+     "value": 40.0,
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.369577,
+       0.277055,
+       0.417202,
+       0.293376
+      ],
+      "quote": "40.0%",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].dob",
+     "value": "1975-09-03",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.520767,
+       0.277055,
+       0.606677,
+       0.293376
+      ],
+      "quote": "1975-09-03",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].nationality",
+     "value": "Swedish",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.705556,
+       0.277055,
+       0.769039,
+       0.293376
+      ],
+      "quote": "Swedish",
+      "provenance_mode": "exact_bbox"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "digital_fast"
+   },
+   "routing_reasons": {
+    "1": []
+   },
+   "unreadable_pages": []
+  }
+ ],
+ "rule_results": [
+  {
+   "rule_id": "KYB_001_MISSING_DOCS",
+   "rule_name": "Required documents present",
+   "status": "FAIL",
+   "severity": "CRITICAL",
+   "message": "Missing required documents: bank_statement.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_002_COMPANY_NAME",
+   "rule_name": "Company name matches across documents",
+   "status": "REVIEW_NEEDED",
+   "severity": "HIGH",
+   "message": "Cannot evaluate: bank_statement is missing.",
+   "evidences": [
+    {
+     "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.165402,
+      0.537617,
+      0.181722
+     ],
+     "quote": "Tomrum Studio ApS",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.100794,
+      0.152069,
+      0.297407,
+      0.173285
+     ],
+     "quote": "Tomrum Studio ApS",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_003_ADDRESS_MATCH",
+   "rule_name": "Registered address matches bank billing address",
+   "status": "REVIEW_NEEDED",
+   "severity": "HIGH",
+   "message": "Cannot evaluate: bank_statement is missing.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_004_UBO_SUM",
+   "rule_name": "Shareholder ownership sums to 100%",
+   "status": "PASS",
+   "severity": "CRITICAL",
+   "message": "Ownership sums to 100.0%.",
+   "evidences": [
+    {
+     "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.369577,
+      0.248548,
+      0.417202,
+      0.264868
+     ],
+     "quote": "60.0%",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.369577,
+      0.277055,
+      0.417202,
+      0.293376
+     ],
+     "quote": "40.0%",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_005_UBO_THRESHOLD",
+   "rule_name": "Beneficial owners are identified",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "All owners at or above 25.0% are identified.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_006_BANK_FRESHNESS",
+   "rule_name": "Bank statement is recent",
+   "status": "REVIEW_NEEDED",
+   "severity": "HIGH",
+   "message": "Cannot evaluate: bank_statement is missing.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_007_REGISTRY_FRESHNESS",
+   "rule_name": "Registry extract is recent",
+   "status": "PASS",
+   "severity": "MEDIUM",
+   "message": "company_registry is 45 days old (limit 180).",
+   "evidences": [
+    {
+     "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.298436,
+      0.472285,
+      0.314756
+     ],
+     "quote": "2026-05-16",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_008_IBAN_VALIDITY",
+   "rule_name": "IBAN checksum is valid",
+   "status": "REVIEW_NEEDED",
+   "severity": "HIGH",
+   "message": "Cannot evaluate: bank_statement is missing.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_009_LOW_CONFIDENCE",
+   "rule_name": "Critical fields extracted with confidence",
+   "status": "PASS",
+   "severity": "MEDIUM",
+   "message": "All critical fields have confidence of at least 0.8.",
+   "evidences": [],
+   "human_override": null
+  }
+ ],
+ "audit_log": [
+  {
+   "timestamp": "2026-12-22T08:51:05.816+00:00",
+   "actor": "system",
+   "action": "case_created",
+   "details": {
+    "domain": "kyb"
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:05.820+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "c420eab454734cc8af2d9e9f8f8065c4",
+    "doc_type": "company_registry",
+    "doc_type_source": "given",
+    "sha256": "9706078abf21bd34185677fb05ec684c441091fdb4174a1d5e4b97c1b29b56d9",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:05.824+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "df2a2e987cdb48c28b8f71acabf31152",
+    "doc_type": "ubo_declaration",
+    "doc_type_source": "given",
+    "sha256": "52c666c1384e7569f812bfd3127f13836283e3ebcad0e963556516c78201594e",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:05.831+00:00",
+   "actor": "system",
+   "action": "run_completed",
+   "details": {
+    "run": 1,
+    "reference_date": "2026-06-30",
+    "extractor": "mock",
+    "vision": "mock_vision",
+    "parser_tiers": {
+     "company_registry": {
+      "1": "digital_fast",
+      "2": "digital_fast"
+     },
+     "ubo_declaration": {
+      "1": "digital_fast"
+     }
+    },
+    "decision": "REJECTED",
+    "statuses": {
+     "KYB_001_MISSING_DOCS": "FAIL",
+     "KYB_002_COMPANY_NAME": "REVIEW_NEEDED",
+     "KYB_003_ADDRESS_MATCH": "REVIEW_NEEDED",
+     "KYB_004_UBO_SUM": "PASS",
+     "KYB_005_UBO_THRESHOLD": "PASS",
+     "KYB_006_BANK_FRESHNESS": "REVIEW_NEEDED",
+     "KYB_007_REGISTRY_FRESHNESS": "PASS",
+     "KYB_008_IBAN_VALIDITY": "REVIEW_NEEDED",
+     "KYB_009_LOW_CONFIDENCE": "PASS"
+    }
+   }
+  }
+ ]
+}

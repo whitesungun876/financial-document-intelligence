@@ -1,0 +1,61 @@
+[project]
+name = "financial-document-intelligence"
+version = "0.1.0"
+description = "KYB cross-document verification with deterministic compliance rules"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "pillow>=10",
+    "pydantic>=2.7",
+    "pymupdf>=1.24",
+    "python-multipart>=0.0.9",
+    "reportlab>=4.2",
+    "sqlalchemy>=2.0",
+    "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+# Only needed for real extraction; the default mock mode runs offline without them.
+llm = [
+    "anthropic[bedrock]>=1.0",
+    "openai>=1.50",
+]
+# Layout OCR for scanned pages. Large: it brings PyTorch and downloads its models on first use.
+ocr = [
+    "docling>=2.159",
+]
+
+[dependency-groups]
+dev = [
+    "financial-document-intelligence[llm]",
+    "httpx2>=2",
+    "pytest>=8",
+    "ruff>=0.6",
+]
+
+[tool.uv.sources]
+financial-document-intelligence = { workspace = true }
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["backend*", "evals*"]
+
+[tool.setuptools.package-data]
+"backend.domains.kyb" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+# Raised by PyMuPDF's own bindings on import.
+filterwarnings = ["ignore:builtin type .* has no __module__ attribute:DeprecationWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+# Newer versions also format Python blocks in Markdown, and the docs are laid out by hand.
+extend-exclude = ["*.md"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

@@ -1,0 +1,907 @@
+{
+ "case_id": "c0d4d84879014d09b9df28e586d147be",
+ "domain": "kyb",
+ "created_at": "2026-12-22T08:51:05.791+00:00",
+ "run": 1,
+ "reference_date": "2026-06-30",
+ "decision": "MANUAL_REVIEW",
+ "documents": [
+  {
+   "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+   "doc_type": "bank_statement",
+   "filename": "bank_statement.pdf",
+   "uploaded_at": "2026-12-22T08:51:05.804+00:00",
+   "fields": [
+    {
+     "field_name": "account_holder_name",
+     "value": "Havblik Rådgivning ApS",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.141646,
+       0.280979,
+       0.157966
+      ],
+      "quote": "Havblik Rådgivning ApS",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "iban",
+     "value": "DK55 9999 0000 0000 09",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.167989,
+       0.212914,
+       0.359447,
+       0.229234
+      ],
+      "quote": "DK55 9999 0000 0000 09",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "billing_address",
+     "value": "Havnevej 18, 2100 København Ø",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.16065,
+       0.349183,
+       0.176971
+      ],
+      "quote": "Havnevej 18, 2100 København Ø",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "statement_date",
+     "value": "2026-06-10",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.722355,
+       0.141646,
+       0.808264,
+       0.157966
+      ],
+      "quote": "2026-06-10",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "currency",
+     "value": "DKK",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.722355,
+       0.16065,
+       0.756893,
+       0.176971
+      ],
+      "quote": "DKK",
+      "provenance_mode": "exact_bbox"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "digital_fast"
+   },
+   "routing_reasons": {
+    "1": []
+   },
+   "unreadable_pages": []
+  },
+  {
+   "document_id": "0ad7cc146bc4442683ac051127283f54",
+   "doc_type": "company_registry",
+   "filename": "company_registry.pdf",
+   "uploaded_at": "2026-12-22T08:51:05.796+00:00",
+   "fields": [
+    {
+     "field_name": "company_name",
+     "value": "Havblik Rådgivning ApS",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "0ad7cc146bc4442683ac051127283f54",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.165402,
+       0.566561,
+       0.181722
+      ],
+      "quote": "Havblik Rådgivning ApS",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "registration_number",
+     "value": "99000009",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "0ad7cc146bc4442683ac051127283f54",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.19866,
+       0.461097,
+       0.214981
+      ],
+      "quote": "99000009",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "registered_address",
+     "value": "Havnevej 16, 2100 København Ø",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "0ad7cc146bc4442683ac051127283f54",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.231919,
+       0.634765,
+       0.248239
+      ],
+      "quote": "Havnevej 16, 2100 København Ø",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "incorporation_date",
+     "value": "2018-03-15",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "0ad7cc146bc4442683ac051127283f54",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.265177,
+       0.472285,
+       0.281498
+      ],
+      "quote": "2018-03-15",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "issue_date",
+     "value": "2026-05-16",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "0ad7cc146bc4442683ac051127283f54",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.298436,
+       0.472285,
+       0.314756
+      ],
+      "quote": "2026-05-16",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "directors[0]",
+     "value": "Anna Testesen",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "0ad7cc146bc4442683ac051127283f54",
+      "doc_type": "company_registry",
+      "page": 2,
+      "bbox": [
+       0.386376,
+       0.129768,
+       0.499365,
+       0.146088
+      ],
+      "quote": "Anna Testesen",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "directors[1]",
+     "value": "Carla Eksempel",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "0ad7cc146bc4442683ac051127283f54",
+      "doc_type": "company_registry",
+      "page": 2,
+      "bbox": [
+       0.386376,
+       0.158275,
+       0.504926,
+       0.174595
+      ],
+      "quote": "Carla Eksempel",
+      "provenance_mode": "exact_bbox"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "digital_fast",
+    "2": "digital_fast"
+   },
+   "routing_reasons": {
+    "1": [],
+    "2": []
+   },
+   "unreadable_pages": []
+  },
+  {
+   "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+   "doc_type": "ubo_declaration",
+   "filename": "ubo_declaration.pdf",
+   "uploaded_at": "2026-12-22T08:51:05.800+00:00",
+   "fields": [
+    {
+     "field_name": "company_name",
+     "value": "Havblik Rådgivning ApS",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.152069,
+       0.335035,
+       0.173285
+      ],
+      "quote": "Havblik Rådgivning ApS",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "declaration_date",
+     "value": "2026-05-31",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.235185,
+       0.353075,
+       0.321095,
+       0.369395
+      ],
+      "quote": "2026-05-31",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].full_name",
+     "value": "Anna Testesen",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.248548,
+       0.213783,
+       0.264868
+      ],
+      "quote": "Anna Testesen",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].ownership_pct",
+     "value": 60.0,
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.369577,
+       0.248548,
+       0.417202,
+       0.264868
+      ],
+      "quote": "60.0%",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].dob",
+     "value": "1980-02-14",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.520767,
+       0.248548,
+       0.606677,
+       0.264868
+      ],
+      "quote": "1980-02-14",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[0].nationality",
+     "value": "Danish",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.705556,
+       0.248548,
+       0.757834,
+       0.264868
+      ],
+      "quote": "Danish",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].full_name",
+     "value": "Bo Prøvemand",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.277055,
+       0.212826,
+       0.293376
+      ],
+      "quote": "Bo Prøvemand",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].ownership_pct",
+     "value": 40.0,
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.369577,
+       0.277055,
+       0.417202,
+       0.293376
+      ],
+      "quote": "40.0%",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].dob",
+     "value": "1975-09-03",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.520767,
+       0.277055,
+       0.606677,
+       0.293376
+      ],
+      "quote": "1975-09-03",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "shareholders[1].nationality",
+     "value": "Swedish",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.705556,
+       0.277055,
+       0.769039,
+       0.293376
+      ],
+      "quote": "Swedish",
+      "provenance_mode": "exact_bbox"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "digital_fast"
+   },
+   "routing_reasons": {
+    "1": []
+   },
+   "unreadable_pages": []
+  }
+ ],
+ "rule_results": [
+  {
+   "rule_id": "KYB_001_MISSING_DOCS",
+   "rule_name": "Required documents present",
+   "status": "PASS",
+   "severity": "CRITICAL",
+   "message": "All required documents are present.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_002_COMPANY_NAME",
+   "rule_name": "Company name matches across documents",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "Company names match across all documents.",
+   "evidences": [
+    {
+     "document_id": "0ad7cc146bc4442683ac051127283f54",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.165402,
+      0.566561,
+      0.181722
+     ],
+     "quote": "Havblik Rådgivning ApS",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.100794,
+      0.152069,
+      0.335035,
+      0.173285
+     ],
+     "quote": "Havblik Rådgivning ApS",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.100794,
+      0.141646,
+      0.280979,
+      0.157966
+     ],
+     "quote": "Havblik Rådgivning ApS",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_003_ADDRESS_MATCH",
+   "rule_name": "Registered address matches bank billing address",
+   "status": "REVIEW_NEEDED",
+   "severity": "HIGH",
+   "message": "Registered address and bank billing address differ.",
+   "evidences": [
+    {
+     "document_id": "0ad7cc146bc4442683ac051127283f54",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.231919,
+      0.634765,
+      0.248239
+     ],
+     "quote": "Havnevej 16, 2100 København Ø",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.100794,
+      0.16065,
+      0.349183,
+      0.176971
+     ],
+     "quote": "Havnevej 18, 2100 København Ø",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_004_UBO_SUM",
+   "rule_name": "Shareholder ownership sums to 100%",
+   "status": "PASS",
+   "severity": "CRITICAL",
+   "message": "Ownership sums to 100.0%.",
+   "evidences": [
+    {
+     "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.369577,
+      0.248548,
+      0.417202,
+      0.264868
+     ],
+     "quote": "60.0%",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.369577,
+      0.277055,
+      0.417202,
+      0.293376
+     ],
+     "quote": "40.0%",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_005_UBO_THRESHOLD",
+   "rule_name": "Beneficial owners are identified",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "All owners at or above 25.0% are identified.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_006_BANK_FRESHNESS",
+   "rule_name": "Bank statement is recent",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "bank_statement is 20 days old (limit 90).",
+   "evidences": [
+    {
+     "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.722355,
+      0.141646,
+      0.808264,
+      0.157966
+     ],
+     "quote": "2026-06-10",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_007_REGISTRY_FRESHNESS",
+   "rule_name": "Registry extract is recent",
+   "status": "PASS",
+   "severity": "MEDIUM",
+   "message": "company_registry is 45 days old (limit 180).",
+   "evidences": [
+    {
+     "document_id": "0ad7cc146bc4442683ac051127283f54",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.298436,
+      0.472285,
+      0.314756
+     ],
+     "quote": "2026-05-16",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_008_IBAN_VALIDITY",
+   "rule_name": "IBAN checksum is valid",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "IBAN checksum is valid.",
+   "evidences": [
+    {
+     "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.167989,
+      0.212914,
+      0.359447,
+      0.229234
+     ],
+     "quote": "DK55 9999 0000 0000 09",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_009_LOW_CONFIDENCE",
+   "rule_name": "Critical fields extracted with confidence",
+   "status": "PASS",
+   "severity": "MEDIUM",
+   "message": "All critical fields have confidence of at least 0.8.",
+   "evidences": [],
+   "human_override": null
+  }
+ ],
+ "audit_log": [
+  {
+   "timestamp": "2026-12-22T08:51:05.791+00:00",
+   "actor": "system",
+   "action": "case_created",
+   "details": {
+    "domain": "kyb"
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:05.796+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "0ad7cc146bc4442683ac051127283f54",
+    "doc_type": "company_registry",
+    "doc_type_source": "given",
+    "sha256": "14e48434f3156294b6f6d2e68ad8eaa1003eb002ad7d58d55a80a9dfd4ca00f6",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:05.800+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "ccc0ba77770a4b43aaf27766ccb986b0",
+    "doc_type": "ubo_declaration",
+    "doc_type_source": "given",
+    "sha256": "67324bcad0c607efc14d2b5e47c9db675cc0c62892b032318cf178a6d3c296ab",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:05.804+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "22c6700fa1ef458d887ae667c2f63fa2",
+    "doc_type": "bank_statement",
+    "doc_type_source": "given",
+    "sha256": "2f7b406499ff9938ae328094a54fc3acde3b4776e18685a0fc44d444be9ef64e",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:05.813+00:00",
+   "actor": "system",
+   "action": "run_completed",
+   "details": {
+    "run": 1,
+    "reference_date": "2026-06-30",
+    "extractor": "mock",
+    "vision": "mock_vision",
+    "parser_tiers": {
+     "bank_statement": {
+      "1": "digital_fast"
+     },
+     "company_registry": {
+      "1": "digital_fast",
+      "2": "digital_fast"
+     },
+     "ubo_declaration": {
+      "1": "digital_fast"
+     }
+    },
+    "decision": "MANUAL_REVIEW",
+    "statuses": {
+     "KYB_001_MISSING_DOCS": "PASS",
+     "KYB_002_COMPANY_NAME": "PASS",
+     "KYB_003_ADDRESS_MATCH": "REVIEW_NEEDED",
+     "KYB_004_UBO_SUM": "PASS",
+     "KYB_005_UBO_THRESHOLD": "PASS",
+     "KYB_006_BANK_FRESHNESS": "PASS",
+     "KYB_007_REGISTRY_FRESHNESS": "PASS",
+     "KYB_008_IBAN_VALIDITY": "PASS",
+     "KYB_009_LOW_CONFIDENCE": "PASS"
+    }
+   }
+  }
+ ]
+}

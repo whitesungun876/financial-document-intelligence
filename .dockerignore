@@ -1,0 +1,11 @@
+# Only what the image needs, so that databases, documents and keys can never end up in it.
+*
+!backend
+!frontend
+backend/tests
+frontend/node_modules
+frontend/dist
+frontend/public/pdfjs
+**/__pycache__
+**/.env*
+**/*.db

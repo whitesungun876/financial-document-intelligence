@@ -1,0 +1,100 @@
+[
+  {
+    "rule_id": "KYB_001_MISSING_DOCS",
+    "rule_name": "Required documents present",
+    "type": "completeness",
+    "severity": "CRITICAL",
+    "evaluator": "required_documents",
+    "params": {
+      "required_doc_types": ["company_registry", "ubo_declaration", "bank_statement"]
+    }
+  },
+  {
+    "rule_id": "KYB_002_COMPANY_NAME",
+    "rule_name": "Company name matches across documents",
+    "type": "cross_document",
+    "severity": "HIGH",
+    "evaluator": "company_name_match",
+    "params": {
+      "name_fields": {
+        "company_registry": "company_name",
+        "ubo_declaration": "company_name",
+        "bank_statement": "account_holder_name"
+      },
+      "legal_suffixes": ["aps", "ltd", "inc", "a/s"],
+      "review_ratio": 0.88
+    }
+  },
+  {
+    "rule_id": "KYB_003_ADDRESS_MATCH",
+    "rule_name": "Registered address matches bank billing address",
+    "type": "cross_document",
+    "severity": "HIGH",
+    "evaluator": "address_match"
+  },
+  {
+    "rule_id": "KYB_004_UBO_SUM",
+    "rule_name": "Shareholder ownership sums to 100%",
+    "type": "math",
+    "severity": "CRITICAL",
+    "evaluator": "ownership_sum",
+    "params": { "expected_pct": 100.0, "tolerance_pct": 0.01 }
+  },
+  {
+    "rule_id": "KYB_005_UBO_THRESHOLD",
+    "rule_name": "Beneficial owners are identified",
+    "type": "logic",
+    "severity": "HIGH",
+    "evaluator": "beneficial_owner_identity",
+    "params": {
+      "threshold_pct": 25.0,
+      "required_fields": { "dob": "date of birth", "nationality": "nationality" }
+    }
+  },
+  {
+    "rule_id": "KYB_006_BANK_FRESHNESS",
+    "rule_name": "Bank statement is recent",
+    "type": "date_math",
+    "severity": "HIGH",
+    "evaluator": "document_freshness",
+    "params": { "doc_type": "bank_statement", "date_field": "statement_date", "max_age_days": 90 }
+  },
+  {
+    "rule_id": "KYB_007_REGISTRY_FRESHNESS",
+    "rule_name": "Registry extract is recent",
+    "type": "date_math",
+    "severity": "MEDIUM",
+    "evaluator": "document_freshness",
+    "params": { "doc_type": "company_registry", "date_field": "issue_date", "max_age_days": 180 }
+  },
+  {
+    "rule_id": "KYB_008_IBAN_VALIDITY",
+    "rule_name": "IBAN checksum is valid",
+    "type": "checksum",
+    "severity": "HIGH",
+    "evaluator": "iban_checksum"
+  },
+  {
+    "rule_id": "KYB_009_LOW_CONFIDENCE",
+    "rule_name": "Critical fields extracted with confidence",
+    "type": "guardrail",
+    "severity": "MEDIUM",
+    "evaluator": "critical_field_confidence",
+    "params": {
+      "min_confidence": 0.8,
+      "critical_fields": [
+        "company_registry.company_name",
+        "company_registry.registered_address",
+        "company_registry.issue_date",
+        "ubo_declaration.company_name",
+        "ubo_declaration.shareholders[*].ownership_pct",
+        "ubo_declaration.shareholders[*].dob",
+        "ubo_declaration.shareholders[*].nationality",
+        "bank_statement.account_holder_name",
+        "bank_statement.billing_address",
+        "bank_statement.iban",
+        "bank_statement.statement_date"
+      ]
+    }
+  }
+]

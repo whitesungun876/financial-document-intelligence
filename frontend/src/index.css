@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* Documents lie on a green desk blotter. Yellow marker is evidence. Blue pen is a person's
+   work: what someone has to decide, or has decided. Red is a failed rule. */
+@theme {
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-blotter: #1f4238;
+  --color-blotter-deep: #17332b;
+  --color-blotter-text: #dbe8e2;
+  --color-sheet: #eff3f1;
+  --color-line: #c9d4cf;
+  --color-ink: #1c2622;
+  --color-muted: #52605a;
+  --color-marker: #ffe45c;
+  --color-pen: #1f49b6;
+  --color-pen-tint: #e6ecfb;
+  --color-fail: #b3261e;
+  --color-fail-tint: #fbe9e7;
+
+  --animate-mark: mark 700ms ease-in-out 2;
+  @keyframes mark {
+    50% {
+      opacity: 0.25;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scrollbar-gutter: auto;
+  }
+  body {
+    background: var(--color-sheet);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.45;
+  }
+  button,
+  select,
+  summary,
+  [type="checkbox"],
+  [type="radio"],
+  [type="file"] {
+    cursor: pointer;
+  }
+  :disabled {
+    cursor: not-allowed;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-pen);
+    outline-offset: 2px;
+  }
+  .on-blotter :focus-visible {
+    outline-color: var(--color-marker);
+  }
+  dialog::backdrop {
+    background: rgb(23 51 43 / 0.55);
+  }
+}

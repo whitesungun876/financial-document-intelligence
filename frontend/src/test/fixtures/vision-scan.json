@@ -1,0 +1,1003 @@
+{
+ "case_id": "8c3a97d4913445f4babb82409f34ddfb",
+ "domain": "kyb",
+ "created_at": "2026-12-22T08:51:06.305+00:00",
+ "run": 1,
+ "reference_date": "2026-06-30",
+ "decision": "MANUAL_REVIEW",
+ "documents": [
+  {
+   "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+   "doc_type": "bank_statement",
+   "filename": "bank_statement.pdf",
+   "uploaded_at": "2026-12-22T08:51:06.555+00:00",
+   "fields": [
+    {
+     "field_name": "account_holder_name",
+     "value": "Tågebanke Data ApS",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.141646,
+       0.261408,
+       0.157966
+      ],
+      "quote": "Tågebanke Data ApS",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "iban",
+     "value": "DK33 9999 0000 0000 17",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.167989,
+       0.212914,
+       0.359447,
+       0.229234
+      ],
+      "quote": "DK33 9999 0000 0000 17",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "billing_address",
+     "value": "Prøvevej 17, 4800 Nykøbing F",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.100794,
+       0.16065,
+       0.327663,
+       0.176971
+      ],
+      "quote": "Prøvevej 17, 4800 Nykøbing F",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "statement_date",
+     "value": "2026-06-10",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.722355,
+       0.141646,
+       0.808264,
+       0.157966
+      ],
+      "quote": "2026-06-10",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "currency",
+     "value": "DKK",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+      "doc_type": "bank_statement",
+      "page": 1,
+      "bbox": [
+       0.722355,
+       0.16065,
+       0.756893,
+       0.176971
+      ],
+      "quote": "DKK",
+      "provenance_mode": "exact_bbox"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "digital_fast"
+   },
+   "routing_reasons": {
+    "1": []
+   },
+   "unreadable_pages": []
+  },
+  {
+   "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+   "doc_type": "company_registry",
+   "filename": "company_registry.pdf",
+   "uploaded_at": "2026-12-22T08:51:06.310+00:00",
+   "fields": [
+    {
+     "field_name": "company_name",
+     "value": "Tågebanke Data ApS",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.165402,
+       0.54699,
+       0.181722
+      ],
+      "quote": "Tågebanke Data ApS",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "registration_number",
+     "value": "99000017",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.19866,
+       0.461097,
+       0.214981
+      ],
+      "quote": "99000017",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "registered_address",
+     "value": "Prøvevej 17, 4800 Nykøbing F",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.231919,
+       0.613245,
+       0.248239
+      ],
+      "quote": "Prøvevej 17, 4800 Nykøbing F",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "incorporation_date",
+     "value": "2026-03-15",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.265177,
+       0.472285,
+       0.281498
+      ],
+      "quote": "2026-03-15",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "issue_date",
+     "value": "2026-05-16",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+      "doc_type": "company_registry",
+      "page": 1,
+      "bbox": [
+       0.386376,
+       0.298436,
+       0.472285,
+       0.314756
+      ],
+      "quote": "2026-05-16",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "directors[0]",
+     "value": "Anna Testesen",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+      "doc_type": "company_registry",
+      "page": 2,
+      "bbox": [
+       0.386376,
+       0.129768,
+       0.499365,
+       0.146088
+      ],
+      "quote": "Anna Testesen",
+      "provenance_mode": "exact_bbox"
+     }
+    },
+    {
+     "field_name": "directors[1]",
+     "value": "Carla Eksempel",
+     "confidence": 0.95,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 1.0,
+      "llm_confidence": 0.95,
+      "provenance_mode": "exact_bbox"
+     },
+     "evidence": {
+      "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+      "doc_type": "company_registry",
+      "page": 2,
+      "bbox": [
+       0.386376,
+       0.158275,
+       0.504926,
+       0.174595
+      ],
+      "quote": "Carla Eksempel",
+      "provenance_mode": "exact_bbox"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "digital_fast",
+    "2": "digital_fast"
+   },
+   "routing_reasons": {
+    "1": [],
+    "2": []
+   },
+   "unreadable_pages": []
+  },
+  {
+   "document_id": "a8525f96c4804e0783f337b9eaad724b",
+   "doc_type": "ubo_declaration",
+   "filename": "ubo_declaration.pdf",
+   "uploaded_at": "2026-12-22T08:51:06.548+00:00",
+   "fields": [
+    {
+     "field_name": "company_name",
+     "value": "Tågebanke Data ApS",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "Tågebanke Data ApS",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "declaration_date",
+     "value": "2026-05-31",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "2026-05-31",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[0].full_name",
+     "value": "Anna Testesen",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "Anna Testesen",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[0].ownership_pct",
+     "value": 60.0,
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "60.0%",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[0].dob",
+     "value": "1980-02-14",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "1980-02-14",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[0].nationality",
+     "value": "Danish",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "Danish",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[1].full_name",
+     "value": "Bo Prøvemand",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "Bo Prøvemand",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[1].ownership_pct",
+     "value": 10.0,
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "10.0%",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[1].dob",
+     "value": "1975-09-03",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "1975-09-03",
+      "provenance_mode": "page_only"
+     }
+    },
+    {
+     "field_name": "shareholders[1].nationality",
+     "value": "Swedish",
+     "confidence": 0.55,
+     "confidence_signals": {
+      "grounding_match": true,
+      "format_valid": true,
+      "ocr_conf": 0.55,
+      "llm_confidence": 0.95,
+      "provenance_mode": "page_only"
+     },
+     "evidence": {
+      "document_id": "a8525f96c4804e0783f337b9eaad724b",
+      "doc_type": "ubo_declaration",
+      "page": 1,
+      "bbox": [
+       0.0,
+       0.0,
+       1.0,
+       1.0
+      ],
+      "quote": "Swedish",
+      "provenance_mode": "page_only"
+     }
+    }
+   ],
+   "parser_tier_used": {
+    "1": "vlm_vision"
+   },
+   "routing_reasons": {
+    "1": [
+     "only 0 characters of text",
+     "images cover 100% of the page",
+     "layout OCR is not installed"
+    ]
+   },
+   "unreadable_pages": []
+  }
+ ],
+ "rule_results": [
+  {
+   "rule_id": "KYB_001_MISSING_DOCS",
+   "rule_name": "Required documents present",
+   "status": "PASS",
+   "severity": "CRITICAL",
+   "message": "All required documents are present.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_002_COMPANY_NAME",
+   "rule_name": "Company name matches across documents",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "Company names match across all documents.",
+   "evidences": [
+    {
+     "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.165402,
+      0.54699,
+      0.181722
+     ],
+     "quote": "Tågebanke Data ApS",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "Tågebanke Data ApS",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.100794,
+      0.141646,
+      0.261408,
+      0.157966
+     ],
+     "quote": "Tågebanke Data ApS",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_003_ADDRESS_MATCH",
+   "rule_name": "Registered address matches bank billing address",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "Registered and billing addresses match.",
+   "evidences": [
+    {
+     "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.231919,
+      0.613245,
+      0.248239
+     ],
+     "quote": "Prøvevej 17, 4800 Nykøbing F",
+     "provenance_mode": "exact_bbox"
+    },
+    {
+     "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.100794,
+      0.16065,
+      0.327663,
+      0.176971
+     ],
+     "quote": "Prøvevej 17, 4800 Nykøbing F",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_004_UBO_SUM",
+   "rule_name": "Shareholder ownership sums to 100%",
+   "status": "REVIEW_NEEDED",
+   "severity": "CRITICAL",
+   "message": "Ownership sums to 70.0%, expected 100.0%. Only a vision model read this text, so check it on the page.",
+   "evidences": [
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "60.0%",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "10.0%",
+     "provenance_mode": "page_only"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_005_UBO_THRESHOLD",
+   "rule_name": "Beneficial owners are identified",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "All owners at or above 25.0% are identified.",
+   "evidences": [],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_006_BANK_FRESHNESS",
+   "rule_name": "Bank statement is recent",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "bank_statement is 20 days old (limit 90).",
+   "evidences": [
+    {
+     "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.722355,
+      0.141646,
+      0.808264,
+      0.157966
+     ],
+     "quote": "2026-06-10",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_007_REGISTRY_FRESHNESS",
+   "rule_name": "Registry extract is recent",
+   "status": "PASS",
+   "severity": "MEDIUM",
+   "message": "company_registry is 45 days old (limit 180).",
+   "evidences": [
+    {
+     "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+     "doc_type": "company_registry",
+     "page": 1,
+     "bbox": [
+      0.386376,
+      0.298436,
+      0.472285,
+      0.314756
+     ],
+     "quote": "2026-05-16",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_008_IBAN_VALIDITY",
+   "rule_name": "IBAN checksum is valid",
+   "status": "PASS",
+   "severity": "HIGH",
+   "message": "IBAN checksum is valid.",
+   "evidences": [
+    {
+     "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+     "doc_type": "bank_statement",
+     "page": 1,
+     "bbox": [
+      0.167989,
+      0.212914,
+      0.359447,
+      0.229234
+     ],
+     "quote": "DK33 9999 0000 0000 17",
+     "provenance_mode": "exact_bbox"
+    }
+   ],
+   "human_override": null
+  },
+  {
+   "rule_id": "KYB_009_LOW_CONFIDENCE",
+   "rule_name": "Critical fields extracted with confidence",
+   "status": "REVIEW_NEEDED",
+   "severity": "MEDIUM",
+   "message": "Confidence below 0.8 or not found at the cited position: ubo_declaration.company_name, ubo_declaration.shareholders[0].ownership_pct, ubo_declaration.shareholders[0].dob, ubo_declaration.shareholders[0].nationality, ubo_declaration.shareholders[1].ownership_pct, ubo_declaration.shareholders[1].dob, ubo_declaration.shareholders[1].nationality.",
+   "evidences": [
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "Tågebanke Data ApS",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "60.0%",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "1980-02-14",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "Danish",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "10.0%",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "1975-09-03",
+     "provenance_mode": "page_only"
+    },
+    {
+     "document_id": "a8525f96c4804e0783f337b9eaad724b",
+     "doc_type": "ubo_declaration",
+     "page": 1,
+     "bbox": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "quote": "Swedish",
+     "provenance_mode": "page_only"
+    }
+   ],
+   "human_override": null
+  }
+ ],
+ "audit_log": [
+  {
+   "timestamp": "2026-12-22T08:51:06.306+00:00",
+   "actor": "system",
+   "action": "case_created",
+   "details": {
+    "domain": "kyb"
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:06.310+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "899f286cb2a14bbc96a246c7ad97c5f9",
+    "doc_type": "company_registry",
+    "doc_type_source": "given",
+    "sha256": "752989194a0410226e90a84e553f3ed6009a47c716d0370599d8f016b25d73db",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:06.548+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "a8525f96c4804e0783f337b9eaad724b",
+    "doc_type": "ubo_declaration",
+    "doc_type_source": "given",
+    "sha256": "81de660d89ab83ef7dc6ebaf1f1f4ec2c66f3b4990def248571f1229decbfa2e",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:06.555+00:00",
+   "actor": "system",
+   "action": "document_uploaded",
+   "details": {
+    "document_id": "b4d104ff8da94d3b8ce94981b0e6eb05",
+    "doc_type": "bank_statement",
+    "doc_type_source": "given",
+    "sha256": "eb35a2611beacd01edeb7f02db0af5fc4ace6d1b06bb5f1b74b4ec749456cde6",
+    "supersedes": null
+   }
+  },
+  {
+   "timestamp": "2026-12-22T08:51:06.799+00:00",
+   "actor": "system",
+   "action": "run_completed",
+   "details": {
+    "run": 1,
+    "reference_date": "2026-06-30",
+    "extractor": "mock",
+    "vision": "mock_vision",
+    "parser_tiers": {
+     "bank_statement": {
+      "1": "digital_fast"
+     },
+     "company_registry": {
+      "1": "digital_fast",
+      "2": "digital_fast"
+     },
+     "ubo_declaration": {
+      "1": "vlm_vision"
+     }
+    },
+    "decision": "MANUAL_REVIEW",
+    "statuses": {
+     "KYB_001_MISSING_DOCS": "PASS",
+     "KYB_002_COMPANY_NAME": "PASS",
+     "KYB_003_ADDRESS_MATCH": "PASS",
+     "KYB_004_UBO_SUM": "REVIEW_NEEDED",
+     "KYB_005_UBO_THRESHOLD": "PASS",
+     "KYB_006_BANK_FRESHNESS": "PASS",
+     "KYB_007_REGISTRY_FRESHNESS": "PASS",
+     "KYB_008_IBAN_VALIDITY": "PASS",
+     "KYB_009_LOW_CONFIDENCE": "REVIEW_NEEDED"
+    }
+   }
+  }
+ ]
+}
